@@ -1,0 +1,6 @@
+# Direct dependencies only — transitive packages resolve automatically.
+gradio==6.20.0
+openai==2.45.0
+python-dotenv==1.2.2
+requests==2.34.2
+beautifulsoup4==4.15.0

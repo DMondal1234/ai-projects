@@ -1,0 +1,20 @@
+# Secrets — this project's .env holds live OpenAI/Groq/Anthropic keys
+.env
+.env.*
+!.env.example
+
+# Virtual environment
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Gradio
+.gradio/
+flagged/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
