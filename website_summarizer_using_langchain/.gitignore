@@ -1,0 +1,15 @@
+# Secrets — holds a live OpenAI key
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Editors
+.vscode/
