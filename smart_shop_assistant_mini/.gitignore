@@ -1,0 +1,26 @@
+# Secrets — holds live OpenAI/Groq/Anthropic keys
+.env
+.env.*
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Gradio
+.gradio/
+flagged/
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
